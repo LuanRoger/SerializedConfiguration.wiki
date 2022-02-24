@@ -1,7 +1,7 @@
 # Welcome to the SerializedConfiguration wiki!
 SerializedConfiguration is a library that helps with configuration management by serializing your project configurations in Yaml or Json.
 
-Example:
+### Simple example:
 ```csharp
 [SectionClass]
 public class ConfigurationModel : IConfigurationModel
@@ -10,7 +10,6 @@ public class ConfigurationModel : IConfigurationModel
     public Person anotherPerson {get; set;}
 }
 ```
-> Model class
 ```csharp
 ConfigurationModel configurationModel = new()
 {
@@ -29,3 +28,13 @@ ConfigurationModel configurationModel = new()
 ConfigManager<ConfigurationModel> configManager = new(Consts.SAVE_FILE_PATH_YAML, SerializationFormat.Yaml, configurationModel);
 configManager.Save();
 ```
+
+## Wiki Sections:
+1. [Instalation](https://github.com/LuanRoger/SerializedConfiguration/wiki/2.-Instalation)
+2. [ConfigManager](https://github.com/LuanRoger/SerializedConfiguration/wiki/3.-ConfigManager)
+3. [Sections](https://github.com/LuanRoger/SerializedConfiguration/wiki/4.-Sections)
+4. [SerializationFormat](https://github.com/LuanRoger/SerializedConfiguration/wiki/5.-SerializationFormat)
+
+## Links
+- [Nuget](https://www.nuget.org/packages/SerializedConfig)
+- [Github Pakcages](https://github.com/LuanRoger/SerializedConfiguration/packages)
