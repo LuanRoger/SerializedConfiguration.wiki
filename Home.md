@@ -3,7 +3,7 @@ SerializedConfiguration is a library that helps with configuration management by
 
 ### Simple example:
 ```csharp
-[SectionClass]
+[ConfigSection]
 public class ConfigurationModel : IConfigurationModel
 {
     public Person person { get; set; }
